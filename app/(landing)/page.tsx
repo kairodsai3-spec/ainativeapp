@@ -1,9 +1,29 @@
-const name = "PAul";
+import Navbar from "@/app/(landing)/Navbar"
+import Footer from "@/app/(landing)/Footer"
+import Hero from "@/app/(landing)/Hero"
+import Features from "@/app/(landing)/Features"
+import About from "@/app/(landing)/About"
+import Team from "@/app/(landing)/Team"
+import TechStack from "@/app/(landing)/TechStack"
+import Testimonial from "@/app/(landing)/Testimonial"
+import LeadForm from "@/app/(landing)/LeadForm"
+import ContactForm from "@/app/(landing)/ContactForm"
+import ChatButton from "@/components/chat/ChatButton"
 
-export default function Home() {
+export default function HomePage() {
   return (
-   <>
-   <h1 className="text-4xl test-amber-6oo font-bold animate-spin" > sdfdsf</h1>
-   <p>Welcome {name} to my Next.js</p>
-   </>)
+    <>
+        <Navbar />
+        <Hero />
+        <Features />
+        <About />
+        <Team />
+        <TechStack />
+        <Testimonial />
+        <LeadForm />
+        <ContactForm />
+        <Footer />
+        <ChatButton />
+    </>
+  )
 }
